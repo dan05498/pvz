@@ -69,7 +69,7 @@ static int vida_inicial(int codigo) {  //Vida de las plantas
     if (codigo == LANZAGUISANTES) {
         return config.VIDA_LANZAGUISANTES;
     }
-    if (codigo == LANZZAHIELO){
+    if (codigo == LANZAHIELO){
         return config.VIDA_LANZAHIELO;
     }
     if (codigo== GIGANTE) {
